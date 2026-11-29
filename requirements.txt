@@ -22,4 +22,4 @@ openconf
 vina
 meeko
 docktdeep
-openbabel
+openbabel-wheel
