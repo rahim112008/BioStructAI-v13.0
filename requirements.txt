@@ -15,8 +15,4 @@ xgboost
 statsmodels
 networkx
 matplotlib
-openconf
-vina
-meeko
-rdkit
 openbabel-wheel
