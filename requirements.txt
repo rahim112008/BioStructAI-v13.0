@@ -18,3 +18,8 @@ statsmodels
 networkx
 matplotlib
 ollama
+openconf
+vina
+meeko
+docktdeep
+openbabel
