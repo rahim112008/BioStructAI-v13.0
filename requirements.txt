@@ -1,8 +1,6 @@
 streamlit
 stmol
 py3Dmol
-ipywidgets
-ipython_genutils
 biopython
 pandas
 numpy
@@ -17,10 +15,8 @@ xgboost
 statsmodels
 networkx
 matplotlib
-ollama
 openconf
 vina
 meeko
-docktdeep
-openbabel-wheel
 rdkit
+openbabel-wheel
