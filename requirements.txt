@@ -1,18 +1,30 @@
-streamlit
-stmol
+# --- Interface & Visualisation ---
+streamlit>=1.36.0
+stmol==0.0.9
+ipywidgets==7.6.3
+ipython-genutils==0.2.0
+ipyspeck==0.6.1
 py3Dmol
+
+# --- Science des données & Bioinformatique ---
 biopython
 pandas
 numpy
-requests
-supabase
-openai
 scipy
 scikit-learn
-plotly
-lifelines
-xgboost
 statsmodels
 networkx
 matplotlib
-openbabel-wheel
+plotly
+lifelines
+xgboost
+requests
+
+# --- Persistance & LLM ---
+supabase
+openai
+
+# --- Chimio-informatique & Docking (pip-compatible) ---
+rdkit
+meeko
+openbabel-wheel==3.1.1.23
